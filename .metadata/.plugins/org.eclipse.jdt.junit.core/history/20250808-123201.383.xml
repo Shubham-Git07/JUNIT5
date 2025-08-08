@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="ArraysTesting.testArray" project="00_Junit5" tests="1" started="1" failures="1" errors="0" ignored="0">
+  <testsuite name="com.demo.ArraysTesting" time="0.104" displayname="ArraysTesting" uniqueid="[engine:junit-jupiter]/[class:com.demo.ArraysTesting]">
+    <testcase name="testArray" classname="com.demo.ArraysTesting" time="0.104" displayname="testArray()" uniqueid="[engine:junit-jupiter]/[class:com.demo.ArraysTesting]/[method:testArray()]">
+      <failure>
+        <expected>2</expected>
+        <actual>4</actual>
+        org.opentest4j.AssertionFailedError: array contents differ at index [0], expected: &lt;2&gt; but was: &lt;4&gt;&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)&#13;
+	at org.junit.jupiter.api.AssertArrayEquals.failArraysNotEqual(AssertArrayEquals.java:440)&#13;
+	at org.junit.jupiter.api.AssertArrayEquals.assertArrayEquals(AssertArrayEquals.java:241)&#13;
+	at org.junit.jupiter.api.AssertArrayEquals.assertArrayEquals(AssertArrayEquals.java:87)&#13;
+	at org.junit.jupiter.api.AssertArrayEquals.assertArrayEquals(AssertArrayEquals.java:83)&#13;
+	at org.junit.jupiter.api.Assertions.assertArrayEquals(Assertions.java:1281)&#13;
+	at com.demo.ArraysTesting.testArray(ArraysTesting.java:13)&#13;
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)&#13;
+&#13;
+
+      </failure>
+    </testcase>
+  </testsuite>
+</testrun>

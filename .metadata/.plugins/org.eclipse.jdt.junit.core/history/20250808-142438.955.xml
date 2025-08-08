@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="ArraysTesting.testArray" project="00_Junit5" tests="1" started="1" failures="1" errors="0" ignored="0">
+  <testsuite name="com.demo.ArraysTesting" time="0.058" displayname="ArraysTesting" uniqueid="[engine:junit-jupiter]/[class:com.demo.ArraysTesting]">
+    <testcase name="testArray" classname="com.demo.ArraysTesting" time="0.058" displayname="testArray()" uniqueid="[engine:junit-jupiter]/[class:com.demo.ArraysTesting]/[method:testArray()]">
+      <failure>
+        <expected>[I@71c3b41</expected>
+        <actual>[I@236e3f4e</actual>
+        org.opentest4j.AssertionFailedError: expected: [I@71c3b41&lt;[2, 4, 6, 8]&gt; but was: [I@236e3f4e&lt;[2, 4, 6, 8]&gt;&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)&#13;
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)&#13;
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)&#13;
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)&#13;
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)&#13;
+	at com.demo.ArraysTesting.testArray(ArraysTesting.java:19)&#13;
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)&#13;
+&#13;
+
+      </failure>
+    </testcase>
+  </testsuite>
+</testrun>

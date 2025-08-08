@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="ArraysTesting.testArray" project="00_Junit5" tests="1" started="1" failures="0" errors="0" ignored="0">
+  <testsuite name="com.demo.ArraysTesting" time="0.048" displayname="ArraysTesting" uniqueid="[engine:junit-jupiter]/[class:com.demo.ArraysTesting]">
+    <testcase name="testArray" classname="com.demo.ArraysTesting" time="0.048" displayname="testArray()" uniqueid="[engine:junit-jupiter]/[class:com.demo.ArraysTesting]/[method:testArray()]"/>
+  </testsuite>
+</testrun>

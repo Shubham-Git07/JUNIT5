@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="ShapeTest.testComputeCircleArea_Supplier" project="00_Junit5" tests="1" started="1" failures="1" errors="0" ignored="0">
+  <testsuite name="com.demo.ShapeTest" time="0.269" displayname="ShapeTest" uniqueid="[engine:junit-jupiter]/[class:com.demo.ShapeTest]">
+    <testcase name="testComputeCircleArea_Supplier" classname="com.demo.ShapeTest" time="0.269" displayname="testComputeCircleArea_Supplier()" uniqueid="[engine:junit-jupiter]/[class:com.demo.ShapeTest]/[method:testComputeCircleArea_Supplier()]">
+      <failure>
+        <expected>75.5</expected>
+        <actual>78.5</actual>
+        org.opentest4j.AssertionFailedError: wrong calculations ==&gt; expected: &lt;75.5&gt; but was: &lt;78.5&gt;&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)&#13;
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)&#13;
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)&#13;
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:76)&#13;
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:972)&#13;
+	at com.demo.ShapeTest.testComputeCircleArea_Supplier(ShapeTest.java:23)&#13;
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)&#13;
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)&#13;
+&#13;
+
+      </failure>
+    </testcase>
+  </testsuite>
+</testrun>

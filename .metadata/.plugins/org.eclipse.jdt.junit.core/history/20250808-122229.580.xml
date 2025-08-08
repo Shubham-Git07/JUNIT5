@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="ShapeTest.testComputeCircleArea_Supplier" project="00_Junit5" tests="1" started="1" failures="0" errors="0" ignored="0">
+  <testsuite name="com.demo.ShapeTest" time="0.093" displayname="ShapeTest" uniqueid="[engine:junit-jupiter]/[class:com.demo.ShapeTest]">
+    <testcase name="testComputeCircleArea_Supplier" classname="com.demo.ShapeTest" time="0.093" displayname="testComputeCircleArea_Supplier()" uniqueid="[engine:junit-jupiter]/[class:com.demo.ShapeTest]/[method:testComputeCircleArea_Supplier()]"/>
+  </testsuite>
+</testrun>
