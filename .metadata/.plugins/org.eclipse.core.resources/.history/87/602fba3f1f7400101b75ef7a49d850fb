@@ -1,0 +1,23 @@
+package com.test;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+import org.junit.jupiter.api.Test;
+
+import com.demo.Shape;
+
+class ShapeTest {
+
+	@Test
+	void testComputeSquareArea() {
+		Shape shape = new Shape();
+		assertEquals(25, shape.computeSquareArea(5));
+	} 
+	
+	@Test
+	void testComputeCircleArea() {
+		Shape shape = new Shape();
+		assertEquals(78.5, shape.computeCircleArea(5));
+	}
+
+}

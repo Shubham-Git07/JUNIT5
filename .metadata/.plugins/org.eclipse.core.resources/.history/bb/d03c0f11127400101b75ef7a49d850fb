@@ -1,0 +1,16 @@
+package com.demo;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+import org.junit.jupiter.api.Test;
+
+class CalcTest {
+
+	@Test
+	void test() {
+		Calc c = new Calc();
+		int res = c.divide(10, 5);
+		assertEquals("Java", "Java");
+	}
+
+}

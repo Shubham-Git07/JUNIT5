@@ -1,0 +1,23 @@
+package com.demo;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+import org.junit.jupiter.api.Test;
+
+class CalcTest {
+
+//	@Test
+//	void test() {
+//		Calc c = new Calc();
+//		int Actualres = c.divide(10, 5);
+//		int expectedRes = 2;
+//		assertEquals(expectedRes, Actualres);
+//	}
+	
+	@Test
+	void test1() {
+		Calc c = new Calc();
+		assertEquals("avaj", c.reverse("java"));
+	}
+
+}

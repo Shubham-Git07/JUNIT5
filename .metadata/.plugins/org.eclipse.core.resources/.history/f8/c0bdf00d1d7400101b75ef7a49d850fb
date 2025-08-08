@@ -1,0 +1,8 @@
+package com.demo;
+
+public class Shape {
+	public double computeSquareArea(double length) {
+		return length * length;
+
+	}
+}

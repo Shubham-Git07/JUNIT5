@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="ShapeTest" project="01_WithoutMaven" tests="2" started="2" failures="0" errors="0" ignored="0">
+  <testsuite name="com.test.ShapeTest" time="0.045" displayname="ShapeTest" uniqueid="[engine:junit-jupiter]/[class:com.test.ShapeTest]">
+    <testcase name="testComputeSquareArea" classname="com.test.ShapeTest" time="0.041" displayname="testComputeSquareArea()" uniqueid="[engine:junit-jupiter]/[class:com.test.ShapeTest]/[method:testComputeSquareArea()]"/>
+    <testcase name="testComputeCircleArea" classname="com.test.ShapeTest" time="0.002" displayname="testComputeCircleArea()" uniqueid="[engine:junit-jupiter]/[class:com.test.ShapeTest]/[method:testComputeCircleArea()]"/>
+  </testsuite>
+</testrun>

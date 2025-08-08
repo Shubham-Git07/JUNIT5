@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="CalcTest" project="00_Junit5" tests="2" started="2" failures="0" errors="0" ignored="0">
+  <testsuite name="com.demo.CalcTest" time="0.055" displayname="CalcTest" uniqueid="[engine:junit-jupiter]/[class:com.demo.CalcTest]">
+    <testcase name="testReverse" classname="com.demo.CalcTest" time="0.051" displayname="testReverse()" uniqueid="[engine:junit-jupiter]/[class:com.demo.CalcTest]/[method:testReverse()]"/>
+    <testcase name="testDivide" classname="com.demo.CalcTest" time="0.002" displayname="testDivide()" uniqueid="[engine:junit-jupiter]/[class:com.demo.CalcTest]/[method:testDivide()]"/>
+  </testsuite>
+</testrun>

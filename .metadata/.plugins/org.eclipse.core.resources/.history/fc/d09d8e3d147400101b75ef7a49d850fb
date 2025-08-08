@@ -1,0 +1,25 @@
+package com.demo;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+import org.junit.jupiter.api.Test;
+
+class CalcTest {
+
+//	@Test
+//	void test() {
+//		Calc c = new Calc();
+//		int Actualres = c.divide(10, 5);
+//		int expectedRes = 2;
+//		assertEquals(expectedRes, Actualres);
+//	}
+	
+	@Test
+	void test() {
+		Calc c = new Calc();
+		String actual = "java";
+		String exp = c.reverse("java");
+		assertEquals(actual, exp);
+	}
+
+}
